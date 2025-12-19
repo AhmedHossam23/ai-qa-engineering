@@ -1,0 +1,40 @@
+# ignore pychache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ignore virtual environment folders
+venv/
+env/
+.venv/
+
+# ignore IDE specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+# ignore OS generated files
+.DS_Store
+Thumbs.db
+# ignore log files
+*.log
+# ignore compiled files
+*.o
+*.so
+*.exe
+# ignore distribution/build folders
+dist/
+build/
+*.egg-info/    
+# ignore coverage reports
+htmlcov/
+.coverage
+.coverage.*
+# ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# ignore dotenv files
+.env
+.env.local
+.env.*.local
+
